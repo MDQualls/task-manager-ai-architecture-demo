@@ -24,6 +24,25 @@ standards.
 
 ------------------------------------------------------------------------
 
+## What The App Does
+
+The application is a small authenticated task manager with a Laravel API
+and a React single-page interface. A user can register for an account or
+sign in, view their current task list, create new tasks, update existing
+tasks, change task status, and delete tasks they no longer need.
+
+On the frontend, the React UI provides the login/register flow, the main
+task list view, and modal-based task creation and editing. On the
+backend, Laravel exposes REST endpoints protected by Sanctum so task
+operations are only available to authenticated users.
+
+In practical terms, this repo demonstrates a complete end-to-end
+workflow: secure authentication, task CRUD operations, a polished web
+interface, and an API architecture organized for maintainability and
+testing.
+
+------------------------------------------------------------------------
+
 ## Architecture Overview
 
 ### Domain Layer
